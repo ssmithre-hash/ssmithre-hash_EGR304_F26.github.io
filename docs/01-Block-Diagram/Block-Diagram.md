@@ -14,7 +14,7 @@ This block diagram goes over how the central hub of the EGR 304 Team 203 combine
 ##  Block Diagram 
 Stellan Smith-Rel Individual Block Diagram
 
-## Explanation
-
-
 ![Example of Indivial Block diagram ](304Ind.drawio.png)
+
+## Explanation
+The two connectors on the block diagram allow the board to communicate with other boards amongst the team, therefore allowing information to be exchanged  . 
