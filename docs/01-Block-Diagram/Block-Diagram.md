@@ -17,4 +17,4 @@ Stellan Smith-Rel Individual Block Diagram
 ![Example of Indivial Block diagram ](304Ind.drawio.png)
 
 ## Explanation
-The two connectors on the block diagram allow the board to communicate with other boards amongst the team, therefore allowing information to be exchanged  . 
+The two connectors on the block diagram allow the board to communicate with other boards amongst the team, therefore allowing information to be exchanged. Additionally, the amplifier and speaker allow for sound to be produced, therefore confirming that the device works and is receiving signals from the other boards.
