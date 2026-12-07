@@ -89,3 +89,12 @@ Component Selection
 
 **Rationale:** The 2N3904 and 2N3906 are the preferred choices because they provide complementary NPN and PNP transistor operation for general-purpose switching and amplification. Using both types allows the circuit to support different switching configurations and complementary analog stages. Their low cost and widespread availability make them practical choices for a student electronics project. The 2N3904BK is a viable alternative NPN transistor, but it offers no fundamental functional advantage over a standard 2N3904 without a specific manufacturer or sourcing requirement.
 
+### Summary Table
+
+| **Component** | **Selected Part** | **Reason for Selection** |
+| --- | --- | --- |
+| 5V 1.5A Voltage Regulator | L7805ABV-DG | Provides a fixed 5V output and supports the required current under suitable thermal conditions. Its straightforward design simplifies circuit implementation. Adequate heat sinking is required when operating at higher currents. |
+| Speaker | FR 8 - 8 OHM | Provides an 8-ohm nominal impedance, making it compatible with amplifier circuits designed for 8-ohm speaker loads. Its power handling, sensitivity, and frequency response should be verified for the final design. |
+| 9V 3A Power Input Connector | PJ-102AH | Provides a through-hole, right-angle barrel jack connection with a documented current rating of up to 5A, exceeding the project's 3A requirement. |
+| 9V Battery | A1604 BK210J | Provides a convenient, replaceable 9V power source in a standard battery format. It is best suited for low-current operation or intermittent loads rather than sustained high-current applications. |
+| Transistors | 2N3904 NPN and 2N3906 PNP | Provides complementary NPN and PNP transistor configurations for general-purpose switching and amplification. Both are inexpensive, widely available, and suitable for low-power circuit applications. |
