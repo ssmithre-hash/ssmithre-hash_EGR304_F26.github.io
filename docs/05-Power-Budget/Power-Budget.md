@@ -15,7 +15,7 @@ This power budget was a critical step in creating our product. By calculating th
 
 ## Conclusions
 
-From the prepared Power Budget, it can be determined that a 9V battery is not enough to operate the speaker. Therefore, a wall-based power supply will be needed. This is informative for both our current design, and for potential future iterations on the design.
+From the prepared Power Budget, it can be determined that a 9V battery is not enough to operate the speaker. Therefore, a wall-based power supply will be needed. This is informative for both our current design, and for potential future iterations on the design. To determine this, the amount of current draw per component was totaled up, and since the total current draw was lower than what the battery could provide, it was necessary to use the barrel-jack instead. Additionally, if the current draw exceeded what the voltage regulator was rated for, then that would have to be swapped out.
 
 ## Resouces
 
