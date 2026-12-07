@@ -8,8 +8,7 @@ This schematic is designed to support the hub-spoke operation of a multi-part ca
 
 
 ![schematic](Final304Schematic.png
-){style width:"350" height:"300;"}
-**Figure ##:** This is the image of the schematic.
+)This is the image of the schematic.
 
 
 ## Resouces
