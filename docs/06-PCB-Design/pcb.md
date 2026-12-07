@@ -18,6 +18,31 @@ This PCB is designed to support the hub-spoke operation of a multi-part cat toy,
 
 **Figure 2:** This is the image of the bottom of the PCB.
 
+![PCBFrontFull](PCB304FrontFull.jpg)
+
+
+
+**Figure 3:** This is the image of the front of the finished PCB.
+
+![PCBBackFull](PCB304BackFull.jpg)
+
+
+
+**Figure 4:** This is the image of the back of the finished PCB.
+
+![PCBFrontEmpty](PCB304FrontEmpty.jpg)
+
+
+
+**Figure 5:** This is the image of the front of the printed PCB.
+
+![PCBBackEmpty](PCB304BackEmpty.jpg)
+
+
+
+**Figure 6:** This is the image of the back of the printed PCB.
+
+
 
 ## Resouces
 
